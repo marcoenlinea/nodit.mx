@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nodit — Deportistas profesionales</title>
+<meta name="claude:search" content="Vista previa navegable del sitio web de Nodit, despacho contable y fiscal: inicio, servicios, páginas por tipo de cliente, contacto y formulario. Sitio de marketing en azul con círculos tipo ábaco y etiquetas de sección para revisión.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/nodit-logo.png">
+<link rel="stylesheet" href="preview.css">
+<script src="site.js" defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0072CE}a:hover{color:#005AA3}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#0F1E33}
+.fld input,.fld select{font:inherit;font-weight:400;font-size:16px;color:#0F1E33;background:#ffffff;border:1px solid #C9D7EA;border-radius:10px;padding:12px 14px;min-height:48px;box-sizing:border-box;width:100%}
+.fld input:focus,.fld select:focus{outline:3px solid #9CC6EE;outline-offset:1px;border-color:#0072CE}
+.nav a{position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1.5px;background:#0072CE;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover{color:#0072CE}
+.nav a:hover::after{transform:scaleX(1)}
+.dd{position:relative}
+.dd .menu{display:none;position:absolute;top:100%;left:-24px;z-index:20;padding-top:10px}
+.dd:hover .menu,.dd:focus-within .menu{display:block}
+.menu a::after{display:none}
+.menu a:hover{background:#F3F7FC}
+@keyframes cuenta{0%,12%{transform:translateX(0)}42%,68%{transform:translateX(var(--d,40px))}96%,100%{transform:translateX(0)}}
+.mv{display:flex;gap:6px;position:relative;animation:cuenta 8s cubic-bezier(.65,0,.35,1) infinite}
+.mv2{animation-delay:1.1s}.mv3{animation-delay:2.2s}.mv4{animation-delay:3.3s}.mv5{animation-delay:.5s;animation-duration:9s}
+@keyframes flota{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}
+.bk{position:absolute;border-radius:50%;pointer-events:none;animation:flota 14s ease-in-out infinite}
+.bk2{animation-delay:-4s;animation-duration:17s}.bk3{animation-delay:-8s;animation-duration:20s}
+@media (prefers-reduced-motion: reduce){.mv,.bk{animation:none}}
+.svc-card{transition:background .2s,border-color .2s,transform .2s}.svc-card:hover{background:rgba(255,255,255,.12) !important;border-color:#71C5E8 !important;transform:translateY(-4px)}.svc-link{transition:background .2s,color .2s}.svc-link:hover{background:#ffffff;color:#003087 !important}
+@media (max-width: 760px){.num-grid{grid-template-columns:1fr !important}.rep-row{grid-template-columns:76px 1fr !important}.rep-st{display:none}}
+@media (max-width: 760px){.tri{grid-template-columns:1fr !important}}
+.soc:hover{background:#0072CE;border-color:#0072CE !important}
+footer nav a:hover,footer address a:hover{color:#ffffff !important}
+.mb-only{display:none !important}
+@media (max-width: 760px){
+.nav,.hdr-cta{display:none !important}
+.mb-only{display:flex !important}
+[style*="padding: 104px 24px"],[style*="padding: 96px 24px"]{padding:64px 20px !important}
+[style*="padding: 80px 24px 96px"]{padding:40px 20px 56px !important}
+[style*="padding: 88px 24px 36px"]{padding:64px 20px 32px !important}
+[style*="padding: 32px 28px 36px"]{padding:24px 16px 28px !important}
+.abx span[style*="width: 40px; height: 40px"]{width:26px !important;height:26px !important;flex-shrink:0}
+.mv1,.mv2,.mv3,.mv4{animation:none !important}
+.hero-txt{align-items:center;text-align:center}
+.hero-txt h1{align-items:center}
+.hero-txt h1>span:first-child{font-size:28px !important;line-height:1.12 !important}
+.hero-txt h1>span:last-child{font-size:20px !important}
+.hero-txt p{font-size:17px !important}
+.hero-txt{display:contents}
+.hero-txt h1{order:1;flex:1 1 100%;text-align:center}
+.hero-viz{order:2}
+.dep-txt{align-items:center;text-align:center}
+.dep-txt h2{font-size:28px !important;line-height:1.15 !important}
+.dep-txt p{font-size:17px !important}
+.dep-txt>div{justify-content:center}
+.dep-txt>a{align-self:center !important}
+.hero-txt p{order:3;flex:1 1 100%;text-align:center}
+[style*="flex: 1 1 100%; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;"]{order:4}
+[style*="justify-content: space-between; gap: 16px 28px"]{order:5}
+[style*="padding: 80px 24px 96px"]{gap:28px !important}
+.bignum{font-size:34px !important}
+[style*="flex: 1 1 190px"]{flex-basis:140px !important;padding:20px 14px !important}
+[style*="flex: 1 1 190px"] span[style*="font-size: 64px"]{font-size:48px !important}
+[style*="flex: 1 1 150px"]{flex-basis:100% !important}
+footer nav{flex-basis:140px !important}
+[style*="justify-content: space-between; gap: 16px 28px"]{justify-content:center !important;text-align:center}
+[style*="border-radius: 28px; padding: 36px"]{padding:24px 18px !important}
+[style*="border-radius: 28px; padding: 34px"]{padding:24px 20px !important}
+[style*="padding: 18px 18px 30px"]{padding:14px 14px 24px !important}
+}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+</style>
+</head>
+<body data-page="Deportistas" data-perfil="deportista">
+
+<div style="font-family: 'Outfit', system-ui, sans-serif; color: #0F1E33; background: #ffffff; width: 100%;">
+
+<header style="position: sticky; top: 0; z-index: 50; background: #ffffff; border-bottom: 1px solid #E3ECF7; box-shadow: 0 6px 20px rgba(0, 48, 135, 0.06);">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+<a href="index.html" aria-label="Nodit, inicio" style="display: flex; align-items: center;"><img src="img/nodit-logo.png" alt="Nodit" style="height: 34px; width: auto; display: block;"></a>
+<nav class="nav" aria-label="Principal" style="display: flex; gap: 36px; flex-wrap: wrap; font-size: 15px; font-weight: 500; letter-spacing: 0.01em;">
+<div class="dd" style="display: flex; align-items: center;">
+<a href="servicios.html" aria-haspopup="true" style="color: #2B3B52; text-decoration: none; padding: 12px 0; display: inline-flex; align-items: center; gap: 6px;">Servicios<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></a>
+<div class="menu">
+<div style="background: #ffffff; border: 1px solid #E3ECF7; border-radius: 18px; box-shadow: 0 20px 48px rgba(10, 27, 51, 0.12); padding: 22px; display: flex; gap: 28px; width: 560px; box-sizing: border-box;">
+<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 2px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #5B6B82; padding: 0 10px 8px;">SERVICIOS</span>
+<a href="maquila-contable.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Maquila contable</a>
+<a href="consultoria-fiscal.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Consultoría fiscal</a>
+<a href="consultoria-financiera.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Consultoría financiera</a>
+<a href="apoyo-administrativo.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Apoyo administrativo</a>
+<a href="sistemas-administrativos.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Sistemas administrativos</a>
+</div>
+<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 2px; border-left: 1px solid #E3ECF7; padding-left: 24px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #5B6B82; padding: 0 10px 8px;">PARA QUIÉN</span>
+<a href="pymes.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">PyMEs</a>
+<a href="personas-fisicas-resico.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Personas físicas y RESICO</a>
+<a href="deportistas.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Deportistas profesionales</a>
+<a href="artistas.html" style="color: #0F1E33; text-decoration: none; padding: 9px 10px; border-radius: 10px; font-size: 15px;">Artistas</a>
+</div>
+</div>
+</div>
+</div>
+<a href="nosotros.html" style="color: #2B3B52; text-decoration: none; padding: 12px 0;">Nosotros</a>
+<a href="preguntas-frecuentes.html" style="color: #2B3B52; text-decoration: none; padding: 12px 0;">Preguntas frecuentes</a>
+</nav>
+<a class="hdr-cta" href="contacto.html" style="background: #0072CE; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 13px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Asesoría inicial</a>
+<button type="button" class="mb-only" aria-label="Menú" aria-expanded="false" data-act="toggleMenu" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #E3ECF7; background: #ffffff; color: #003087; align-items: center; justify-content: center; cursor: pointer; padding: 0;"><div class="if" data-if="menuClosed"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg></div><div class="if" data-if="menuOpen"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></div></button>
+</div>
+<div class="if" data-if="menuOpen">
+<nav class="mb-only" aria-label="Menú móvil" style="flex-direction: column; padding: 4px 20px 24px; background: #ffffff; border-top: 1px solid #E3ECF7;">
+<a href="servicios.html" data-act="closeMenu" style="color: #0F1E33; text-decoration: none; font-size: 18px; font-weight: 600; padding: 16px 0; border-bottom: 1px solid #E3ECF7;">Servicios</a>
+<a href="deportistas.html" data-act="closeMenu" style="color: #0F1E33; text-decoration: none; font-size: 18px; font-weight: 600; padding: 16px 0; border-bottom: 1px solid #E3ECF7;">Deportistas y artistas</a>
+<a href="nosotros.html" data-act="closeMenu" style="color: #0F1E33; text-decoration: none; font-size: 18px; font-weight: 600; padding: 16px 0; border-bottom: 1px solid #E3ECF7;">Nosotros</a>
+<a href="preguntas-frecuentes.html" data-act="closeMenu" style="color: #0F1E33; text-decoration: none; font-size: 18px; font-weight: 600; padding: 16px 0; border-bottom: 1px solid #E3ECF7;">Preguntas frecuentes</a>
+<a href="contacto.html" data-act="closeMenu" style="margin-top: 20px; background: #0072CE; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 24px; border-radius: 999px; text-align: center;">Agenda tu asesoría inicial</a>
+</nav>
+</div>
+</header>
+
+<section style="background: #F6F9FD; position: relative; overflow: hidden;">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none;"><span style="position: absolute; width: 200px; height: 200px; border-radius: 50%; background: #71C5E8; opacity: 0.22; left: -70px; top: 40px;"></span><span style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: #FFED00; opacity: 0.4; left: 28%; top: 36px;"></span><span style="position: absolute; width: 140px; height: 140px; border-radius: 50%; background: #0072CE; opacity: 0.1; right: -40px; top: 30%;"></span><span style="position: absolute; width: 36px; height: 36px; border-radius: 50%; background: #F37F1C; opacity: 0.3; right: 22%; bottom: 40px;"></span><span style="position: absolute; width: 80px; height: 80px; border-radius: 50%; background: #95C11F; opacity: 0.18; left: 8%; bottom: 30px;"></span></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 88px 24px 88px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px;">
+<h1 style="margin: 0; display: flex; flex-direction: column; gap: 12px; align-items: center; letter-spacing: -0.02em; color: #0F1E33;"><span style="font-size: clamp(36px, 4.4vw, 56px); line-height: 1.06; font-weight: 700;">Tú juegas para ganar.<br>Nosotros cuidamos lo que ganas.</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #44546B; max-width: 720px; text-wrap: balance;">Contabilidad y estrategia fiscal para deportistas profesionales de todo México. Ordenamos tus ingresos para que tu carrera también te dé tranquilidad fuera de la cancha.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; padding-top: 6px;"><a href="#diagnostico" style="background: #0072CE; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px;">Habla con un especialista</a><a href="#como" style="background: transparent; color: #0072CE; text-decoration: none; font-weight: 700; font-size: 17px; padding: 15px 26px; border-radius: 999px; border: 1.5px solid #0072CE;">Cómo trabajamos</a></div><div style="padding-top: 8px;"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;"><span style="font-size: 15px; font-weight: 600; color: #003087; background: #ffffff; border: 1px solid #C9D7EA; padding: 9px 18px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #0072CE;"></span>Fútbol</span><span style="font-size: 15px; font-weight: 600; color: #003087; background: #ffffff; border: 1px solid #C9D7EA; padding: 9px 18px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #71C5E8;"></span>Box</span><span style="font-size: 15px; font-weight: 600; color: #003087; background: #ffffff; border: 1px solid #C9D7EA; padding: 9px 18px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F37F1C;"></span>Básquetbol</span><span style="font-size: 15px; font-weight: 600; color: #003087; background: #ffffff; border: 1px solid #C9D7EA; padding: 9px 18px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #95C11F;"></span>Béisbol</span></div></div>
+</div>
+</section>
+<section style="background: #ffffff; position: relative; overflow: hidden;"><div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 820px; margin: 0 auto;"><h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #0F1E33;">Tu carrera tiene sus propios números.</h2><p style="margin: 0; font-size: 19px; line-height: 1.6; color: #44546B; text-wrap: balance;">Cada ingreso llega distinto y cada uno se declara distinto. Por eso conviene tenerlos en orden desde el primer contrato.</p></div><div class="tri" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;"><article style="min-width: 0; background: #ffffff; border: 1px solid #E3ECF7; border-radius: 24px; padding: 30px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span aria-hidden="true" style="display: flex; gap: 6px;"><span style="width: 22px; height: 22px; border-radius: 50%; background: #0072CE;"></span><span style="width: 22px; height: 22px; border-radius: 50%; background: #0072CE; opacity: 0.35;"></span></span><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0F1E33;">Ingresos que cambian</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Sueldo, bonos, premios y patrocinios llegan en momentos distintos durante la temporada.</p></article><article style="min-width: 0; background: #ffffff; border: 1px solid #E3ECF7; border-radius: 24px; padding: 30px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span aria-hidden="true" style="display: flex; gap: 6px;"><span style="width: 22px; height: 22px; border-radius: 50%; background: #71C5E8;"></span><span style="width: 22px; height: 22px; border-radius: 50%; background: #71C5E8; opacity: 0.35;"></span></span><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0F1E33;">Tu imagen también genera</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Derechos de imagen, publicidad y redes sociales son ingresos que hay que declarar bien.</p></article><article style="min-width: 0; background: #ffffff; border: 1px solid #E3ECF7; border-radius: 24px; padding: 30px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span aria-hidden="true" style="display: flex; gap: 6px;"><span style="width: 22px; height: 22px; border-radius: 50%; background: #F37F1C;"></span><span style="width: 22px; height: 22px; border-radius: 50%; background: #F37F1C; opacity: 0.35;"></span></span><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0F1E33;">Ingresos de otros países</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Si juegas, peleas o compites fuera de México, tus obligaciones fiscales cambian.</p></article><article style="min-width: 0; background: #ffffff; border: 1px solid #E3ECF7; border-radius: 24px; padding: 30px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span aria-hidden="true" style="display: flex; gap: 6px;"><span style="width: 22px; height: 22px; border-radius: 50%; background: #95C11F;"></span><span style="width: 22px; height: 22px; border-radius: 50%; background: #95C11F; opacity: 0.35;"></span></span><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0F1E33;">Una carrera intensa</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Lo que ordenas hoy es lo que te da tranquilidad cuando llegue el retiro.</p></article></div></div></section>
+<div id="como"></div><section style="background: #F6F9FD; position: relative; overflow: hidden;"><div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;"><div style="background: #ffffff; border: 1px solid #E3ECF7; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 28px; box-shadow: 0 20px 48px rgba(0, 48, 135, 0.06);"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 820px; margin: 0 auto;"><h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #0F1E33;">Cómo trabajamos contigo</h2></div><ul class="tri" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 40px; font-size: 17px; line-height: 1.5; color: #0F1E33; text-align: center; width: 1159px"><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Declaraciones mensuales y anual al día</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Revisión fiscal de contratos y patrocinios</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Orden de ingresos por imagen y publicidad</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Flujo de efectivo y presupuesto personal</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Coordinación con tu representante o agente</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Un reporte claro de cómo vas, cada mes</span></li></ul><div style="display: flex; justify-content: center;"><a href="#diagnostico" style="background: #0072CE; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px;">Agenda tu asesoría inicial</a></div></div></div></section>
+<section style="background: #ffffff; position: relative; overflow: hidden;"><div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 820px; margin: 0 auto;"><h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #0F1E33;">Así empezamos</h2></div><ol class="tri" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px;"><li style="min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span style="width: 60px; height: 60px; border-radius: 50%; background: #0072CE; color: #ffffff; font-size: 20px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;">01</span><h3 style="margin: 0; font-size: 20px; font-weight: 700;">Asesoría inicial</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Platicamos de tu carrera, tus contratos y tus ingresos.</p></li><li style="min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span style="width: 60px; height: 60px; border-radius: 50%; background: #71C5E8; color: #003087; font-size: 20px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;">02</span><h3 style="margin: 0; font-size: 20px; font-weight: 700;">Ordenamos tu situación</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Revisamos lo que ya declaraste y ponemos todo al corriente.</p></li><li style="min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;"><span style="width: 60px; height: 60px; border-radius: 50%; background: #95C11F; color: #003087; font-size: 20px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;">03</span><h3 style="margin: 0; font-size: 20px; font-weight: 700;">Trabajamos contigo cada mes</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #44546B;">Llevamos tus números y te decimos qué significan.</p></li></ol></div></section>
+<section style="background: #F6F9FD; position: relative; overflow: hidden;"><div style="position: relative; max-width: 880px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;"><div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 820px; margin: 0 auto;"><h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #0F1E33;">Preguntas frecuentes</h2></div><div style="display: flex; flex-direction: column; border-top: 1px solid #E3ECF7;"><details open="" style="border-bottom: 1px solid #E3ECF7; padding: 22px 0;"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 19px; font-weight: 700; min-height: 44px; cursor: pointer;">¿Tengo que declarar si mi club ya me retiene impuestos?<svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.65; color: #44546B;">Depende de tus ingresos y de cómo te pagan. En muchos casos sí debes presentar declaración anual. Lo revisamos contigo en la asesoría inicial.</p></details><details style="border-bottom: 1px solid #E3ECF7; padding: 22px 0;"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 19px; font-weight: 700; min-height: 44px; cursor: pointer;">¿Pueden trabajar con mi representante?<svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.65; color: #44546B;">Sí. Trabajamos en coordinación con tu representante, agente o familia, siempre con tu autorización.</p></details><details style="border-bottom: 1px solid #E3ECF7; padding: 22px 0;"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 19px; font-weight: 700; min-height: 44px; cursor: pointer;">¿Qué pasa con lo que gano por patrocinios o redes sociales?<svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.65; color: #44546B;">Son ingresos que se declaran. Te ayudamos a registrarlos bien y a conservar los comprobantes que necesitas.</p></details><details style="border-bottom: 1px solid #E3ECF7; padding: 22px 0;"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 19px; font-weight: 700; min-height: 44px; cursor: pointer;">¿Atienden a deportistas fuera de Guadalajara?<svg class="chev" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0072CE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.65; color: #44546B;">Sí. Trabajamos con deportistas de todo México a distancia, y en persona en la zona metropolitana de Guadalajara.</p></details></div></div></section>
+<section id="diagnostico" style="background: #003087; color: #ffffff; position: relative; overflow: hidden;">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none;"><span style="position: absolute; width: 220px; height: 220px; border-radius: 50%; background: #0072CE; opacity: 0.35; right: -80px; top: -60px;"></span><span style="position: absolute; width: 40px; height: 40px; border-radius: 50%; background: #71C5E8; opacity: 0.3; left: 10%; bottom: 50px;"></span><span style="position: absolute; width: 120px; height: 120px; border-radius: 50%; background: #0072CE; opacity: 0.3; left: -50px; top: 40%;"></span></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center;">
+<div class="ct-txt" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+<h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em;">Habla con un especialista</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D7EA;">Cuéntanos de tu carrera y te ayudamos a entender tus números.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 17px; line-height: 1.5; color: #EAF3FC;"><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Revisamos tu situación actual</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Te explicamos tus números en lenguaje claro</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Te decimos qué necesitas y qué no</span></li><li style="display: flex; gap: 12px; align-items: flex-start;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px;"><path d="M20 6 9 17l-5-5"></path></svg><span>Sin costo y sin compromiso</span></li></ul>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; background: #ffffff; color: #0F1E33; border-radius: 28px; padding: 36px;">
+<div class="if" data-if="sent">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start; padding: 20px 0;">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: #0072CE; display: inline-flex; align-items: center; justify-content: center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+<h3 style="margin: 0; font-size: 26px; font-weight: 800;">¡Gracias! Recibimos tu solicitud.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #44546B;">Un asesor de Nodit te escribirá por WhatsApp o correo para agendar tu asesoría inicial.</p>
+<button type="button" data-act="reset" style="font: inherit; font-weight: 700; color: #0072CE; background: none; border: none; padding: 10px 0; cursor: pointer; min-height: 44px;">Enviar otra solicitud</button>
+</div>
+</div>
+<div class="if" data-if="notSent">
+<form style="display: flex; flex-direction: column; gap: 18px;" aria-label="Solicitud de asesoría inicial">
+<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px;">
+<legend style="font-size: 14px; font-weight: 600; padding: 0 0 10px;">¿Para quién es la asesoría?</legend>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+<div class="if" data-if="isEmpresa">
+<button type="button" aria-pressed="true" data-act="pickEmpresa" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #0072CE; background: #0072CE; color: #ffffff; cursor: pointer;">Mi empresa</button>
+<button type="button" aria-pressed="false" data-act="pickResico" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Soy RESICO o persona física</button>
+<button type="button" aria-pressed="false" data-act="pickDeportista" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Soy deportista o artista</button>
+</div>
+<div class="if" data-if="isResico">
+<button type="button" aria-pressed="false" data-act="pickEmpresa" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Mi empresa</button>
+<button type="button" aria-pressed="true" data-act="pickResico" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #0072CE; background: #0072CE; color: #ffffff; cursor: pointer;">Soy RESICO o persona física</button>
+<button type="button" aria-pressed="false" data-act="pickDeportista" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Soy deportista o artista</button>
+</div>
+<div class="if" data-if="isDeportista">
+<button type="button" aria-pressed="false" data-act="pickEmpresa" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Mi empresa</button>
+<button type="button" aria-pressed="false" data-act="pickResico" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #C9D7EA; background: #ffffff; color: #0F1E33; cursor: pointer;">Soy RESICO o persona física</button>
+<button type="button" aria-pressed="true" data-act="pickDeportista" style="flex: 1 1 150px; font: inherit; font-size: 16px; font-weight: 700; min-height: 48px; border-radius: 12px; border: 2px solid #0072CE; background: #0072CE; color: #ffffff; cursor: pointer;">Soy deportista o artista</button>
+</div>
+</div>
+</fieldset>
+<div style="display: flex; flex-wrap: wrap; gap: 16px;">
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Nombre<input type="text" name="nombre" autocomplete="given-name" placeholder="Tu nombre"></label>
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Apellido<input type="text" name="apellido" autocomplete="family-name" placeholder="Tu apellido"></label>
+</div>
+<div class="if" data-if="isEmpresa">
+<div style="display: flex; flex-wrap: wrap; gap: 16px;">
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Empresa<input type="text" name="empresa" autocomplete="organization" placeholder="Nombre de tu empresa"></label>
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Giro<select name="giro"><option>Manufactura</option><option>Comercialización</option><option>Logística</option><option>Espectáculos</option><option>Servicios</option><option>Otro</option></select></label>
+</div>
+<label class="fld">¿Qué necesitas?<select name="servicio"><option>Aún no lo sé, quiero una asesoría inicial</option><option>Maquila contable</option><option>Consultoría fiscal</option><option>Consultoría financiera</option><option>Apoyo administrativo</option><option>Implementación de sistemas administrativos</option></select></label>
+</div>
+<div class="if" data-if="isDeportista">
+<div style="display: flex; flex-wrap: wrap; gap: 16px;">
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Disciplina<select name="disciplina"><option>Fútbol</option><option>Box</option><option>Básquetbol</option><option>Béisbol</option><option>Otro deporte</option><option>Música</option><option>Actuación</option><option>Otra disciplina artística</option></select></label>
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Situación<select name="situacion"><option>En activo en México</option><option>En activo en el extranjero</option><option>Retirado</option></select></label>
+</div>
+</div>
+<div class="if" data-if="isResico">
+<label class="fld">Actividad<select name="actividad"><option>Servicios profesionales</option><option>Comercio</option><option>Arrendamiento</option><option>Actividad empresarial</option><option>Otra</option></select></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px;">
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">WhatsApp<input type="tel" name="whatsapp" autocomplete="tel" placeholder="33 0000 0000"></label>
+<label class="fld" style="flex: 1 1 200px; min-width: 0;">Correo<input type="email" name="correo" autocomplete="email" placeholder="tu@correo.com"></label>
+</div>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #44546B; cursor: pointer;"><input type="checkbox" name="privacidad" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #0072CE; flex: none;">Acepto el <a href="aviso-de-privacidad.html">aviso de privacidad</a> y que Nodit me contacte sobre mi solicitud.</label>
+<button type="button" data-act="submit" style="font: inherit; font-size: 17px; font-weight: 800; min-height: 56px; border-radius: 999px; border: none; background: #0072CE; color: #ffffff; cursor: pointer;">Agendar mi asesoría inicial</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+
+<footer style="background: #00226A; color: #C9D7EA; position: relative; overflow: hidden;">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none;"><span style="position: absolute; width: 220px; height: 220px; border-radius: 50%; background: #0072CE; opacity: 0.18; right: -70px; top: -80px;"></span><span style="position: absolute; width: 44px; height: 44px; border-radius: 50%; background: #71C5E8; opacity: 0.2; left: 8%; top: 64px;"></span><span style="position: absolute; width: 120px; height: 120px; border-radius: 50%; background: #003087; opacity: 0.6; left: -40px; bottom: -40px;"></span></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 88px 24px 36px; display: flex; flex-direction: column; gap: 56px;">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px;">
+<img src="img/nodit-logo-blanco.png" alt="Nodit" style="height: 48px; width: auto;">
+<p style="margin: 0; font-size: 16px; font-weight: 500; letter-spacing: 0.18em; color: #ffffff;">CONECTA. DECIDE. CRECE.</p>
+<p style="margin: 0; max-width: 520px; font-size: 16px; line-height: 1.6; color: #C9D7EA;">Despacho contable y fiscal en Guadalajara. Trabajamos con PyMEs, artistas y deportistas profesionales de todo México.</p>
+<div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; justify-content: center; padding-top: 4px;"><a href="#" aria-label="Nodit en Instagram" class="soc" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="#" aria-label="Nodit en TikTok" class="soc" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c.4 2.6 2.4 4.6 5 5"></path></svg></a><a href="#" aria-label="Nodit en Facebook" class="soc" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a><a href="#" aria-label="Nodit en LinkedIn" class="soc" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10.5V17"></path><path d="M8 7.2v.01"></path><path d="M12 17v-6.5"></path><path d="M12 13.5a2.5 2.5 0 0 1 5 0V17"></path></svg></a><a href="#" aria-label="Nodit en WhatsApp" class="soc" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12z"></path><path d="M9 9.5c.5 2 2 3.5 4 4l1-1 2 1"></path></svg></a><span style="font-size: 15px; font-weight: 600; color: #ffffff; padding-left: 6px;">@nodit</span></div>
+</div>
+<div style="height: 1px; background: #1A3F86;"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 32px;">
+<nav aria-label="Servicios" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #71C5E8; padding-bottom: 6px;">SERVICIOS</span>
+<a href="maquila-contable.html" style="color: #C9D7EA; text-decoration: none;">Maquila contable</a>
+<a href="consultoria-fiscal.html" style="color: #C9D7EA; text-decoration: none;">Consultoría fiscal</a>
+<a href="consultoria-financiera.html" style="color: #C9D7EA; text-decoration: none;">Consultoría financiera</a>
+<a href="apoyo-administrativo.html" style="color: #C9D7EA; text-decoration: none;">Apoyo administrativo</a>
+<a href="sistemas-administrativos.html" style="color: #C9D7EA; text-decoration: none;">Sistemas administrativos</a>
+</nav>
+<nav aria-label="Para quién" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #71C5E8; padding-bottom: 6px;">PARA QUIÉN</span>
+<a href="pymes.html" style="color: #C9D7EA; text-decoration: none;">PyMEs</a>
+<a href="personas-fisicas-resico.html" style="color: #C9D7EA; text-decoration: none;">Personas físicas y RESICO</a>
+<a href="deportistas.html" style="color: #C9D7EA; text-decoration: none;">Deportistas</a>
+<a href="artistas.html" style="color: #C9D7EA; text-decoration: none;">Artistas</a>
+</nav>
+<nav aria-label="Nodit" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #71C5E8; padding-bottom: 6px;">NODIT</span>
+<a href="nosotros.html" style="color: #C9D7EA; text-decoration: none;">Nosotros</a>
+<a href="preguntas-frecuentes.html" style="color: #C9D7EA; text-decoration: none;">Preguntas frecuentes</a>
+<a href="contacto.html" style="color: #C9D7EA; text-decoration: none;">Asesoría inicial</a>
+</nav>
+<address style="flex: 1 1 240px; min-width: 0; font-style: normal; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #71C5E8; padding-bottom: 6px;">CONTACTO</span>
+<span style="display: flex; gap: 10px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span>C. Osa Mayor 3806, La Calma<br>Zapopan, Jal. C.P. 45070</span></span>
+<a href="tel:+523320035021" style="color: #C9D7EA; text-decoration: none; display: flex; gap: 10px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px;"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>33 2003 5021 / 22</a>
+<span style="display: flex; gap: 10px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#71C5E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px;"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>[Correo de contacto]@nodit.mx</span>
+</address>
+</div>
+<div style="border-top: 1px solid #1A3F86; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #9FB2CC;">
+<span>© 2026 Nodo Gestión y Estrategia, S.C. Todos los derechos reservados.</span>
+<span style="display: flex; gap: 20px; flex-wrap: wrap;"><a id="aviso" href="aviso-de-privacidad.html" style="color: #9FB2CC;">Aviso de privacidad</a><a href="aviso-de-privacidad.html" style="color: #9FB2CC;">Términos y condiciones</a></span>
+</div>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>

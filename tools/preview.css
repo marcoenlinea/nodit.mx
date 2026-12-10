@@ -1,0 +1,20 @@
+[hidden]{display:none !important}
+.if{display:contents}
+html{scroll-behavior:smooth}
+body{margin:0}
+img{max-width:100%}
+/* Modo revisión */
+.rv-sec{position:relative}
+.rv-tag{position:absolute;top:10px;left:10px;z-index:40;font:600 12px/1 'Outfit',system-ui,sans-serif;letter-spacing:.02em;color:#ffffff;background:#F37F1C;padding:6px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15);pointer-events:none}
+.rv-off .rv-tag{display:none}
+.rv-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:12px;background:#0F1E33;color:#ffffff;font:500 13px/1.3 'Outfit',system-ui,sans-serif;padding:8px 8px 8px 16px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:calc(100% - 32px);box-sizing:border-box}
+.rv-bar button{font:inherit;font-weight:700;color:#0F1E33;background:#ffffff;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+
+/* Orden del hero en celular: título, ábaco, párrafo, botones, puntos de confianza */
+@media (max-width:760px){
+.hero-txt{display:contents !important}
+[style*="justify-content: center; gap: 16px 40px"]{order:5}
+}
+@media (max-width:520px){.rv-bar .rv-long{display:none}}
+@media (min-width:521px){.rv-bar .rv-short{display:none}}
+@media (max-width:760px){.art-wrap>*{flex:1 1 100% !important}.art-wrap aside{position:static !important}}
